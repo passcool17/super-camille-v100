@@ -1,8 +1,10 @@
 # Super Camille · Realism
 
-**[Play in your browser →](https://passcool17.github.io/super-camille/)**
+> Frozen prototype of Super Camille at commit 33b50e8 (before the underwater level).
 
-[![Super Camille · Realism](og-image.jpg)](https://passcool17.github.io/super-camille/)
+**[Play in your browser →](https://passcool17.github.io/super-camille-v100/)**
+
+[![Super Camille · Realism](og-image.jpg)](https://passcool17.github.io/super-camille-v100/)
 
 Recover the three Conduit Cores and bring down Krag-Bowser's bridge with Camille. The whole 3D WebGL2 game lives in [one HTML file](index.html), paired with 10 Quebec French voice clips in `assets/voices/`. No installation, account, or build step required.
 
